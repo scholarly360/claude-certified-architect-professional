@@ -1,23 +1,5 @@
 # CCAR-P Domain 1: Solution Design and Architecture
 
-## Scope and version note ⭐
-- **Two versions of the guide.** Anthropic released the updated exam guide (v1.1) on 17 Nov 2026. Exams from 7 Dec have 70 questions instead of 63, still in 120 minutes. 60 are scored and 10 are unscored, and you can't tell which. The 720 pass mark and the $175 fee don't change.
-- **Domain 1 weight.** Domain 1 goes from 17% to 18%. The v1.0 topics (business requirements, end-to-end design, decomposition) are all still in v1.1. **This guide follows v1.1**, so it also works if you sit the exam before 7 Dec.
-- **Version-dependent items are flagged with ⚠️.** These are model names, context sizes, beta status and feature parity across clouds. Check them against current docs.
-
-**Sub-domains (taken from the six v1.1 skills):**
-
-| # | Sub-domain | Yield |
-|---|---|---|
-| 1.1 | Value-based decisions and requirements | ⭐ |
-| 1.2 | Task delegation (Claude / human / shared) | ⭐⭐ |
-| 1.3 | Pattern selection (workflow / agentic / augmented LLM / Skills) | ⭐⭐⭐ |
-| 1.4 | Orchestrator and subagent decomposition | ⭐⭐ |
-| 1.5 | End-to-end architecture evaluation | ⭐ |
-| 1.6 | Deployment surface and runtime selection (new) | ⭐⭐ |
-
----
-
 # Part 1: Sub-domains
 
 ## 1.1 Value-Based Decisions and Requirements ⭐
@@ -384,5 +366,3 @@ Tracing: one trace ID per run, one span per subagent and tool call
 - Constraints decide the platform. Ownership decides the runtime (self-hosted SDK vs Managed Agents).
 - Batch for offline work, caching for repeated prefixes, routing for model tiering.
 - Treat retrieved content, MCP results and third-party Skills as data, never as instructions.
-
-Want a 10-question quiz or flashcards on this domain?
